@@ -1,9 +1,9 @@
 {
   "frames": 192,
-  "base": "/sequences/home3d-202611300535/desktop",
-  "mobileBase": "/sequences/home3d-202611300535/mobile",
+  "base": "/sequences/home3d-202612030641/desktop",
+  "mobileBase": "/sequences/home3d-202612030641/mobile",
   "ext": "webp",
-  "poster": "/sequences/home3d-202611300535/desktop/f0191.webp",
+  "poster": "/sequences/home3d-202612030641/desktop/f0191.webp",
   "mobileFocus": 0.5,
   "mobileStep": 1,
   "hold": {
